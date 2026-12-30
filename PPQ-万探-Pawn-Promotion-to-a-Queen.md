@@ -1,10 +1,10 @@
 ---
-title: ♗2♕（Pawn Promotion to a Queen）· 万探 PPQ 系列
+title: ♙2♕（Pawn Promotion to a Queen）· 万探 PPQ 系列
 tags: [tech, ai, llm, cosmotry, ppq, 商业产品]
 updated: 2026-12-30
 ---
 
-# ♗2♕（Pawn Promotion to a Queen）
+# ♙2♕（Pawn Promotion to a Queen）
 
 > 读作 **Pawn Promotion to a Queen**
 
